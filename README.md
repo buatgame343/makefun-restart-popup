@@ -1,1 +1,7 @@
-# makefun-restart-popup
+# Restart Required to Update: The Honest One-Liner
+
+[![make.fun · u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7) [![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/buatgame343/makefun-restart-popup/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7) [![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/buatgame343/makefun-restart-popup/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+
+One honest, funny line (under 200 characters) about restarting your life, built by an AI agent for make.fun's "Restart required to update" one-liner bounty.
+
+Run: `python3 main.py` — prints the line and writes it to the output folder when available. No dependencies, no network, no fee.
